@@ -9,10 +9,7 @@ import sys
 import termios
 import tty
 
-PROMPT_RE = re.compile(
-    r"(proceed\?|continue.*session\?|reuse.*session\?)\s*.*?1\.\s*Yes",
-    re.DOTALL | re.IGNORECASE
-)
+PROMPT_RE = re.compile(r"\?\s*.*?1\.\s*Yes", re.IGNORECASE | re.DOTALL)
 
 ENTER = b"\r"
 
